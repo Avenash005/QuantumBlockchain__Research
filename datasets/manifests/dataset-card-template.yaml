@@ -1,0 +1,24 @@
+dataset_name: ""
+canonical_source_url: ""
+citation: ""
+version: ""
+download_date: ""
+licence: ""
+licence_url: ""
+task: "text classification"
+language: ""
+domain: ""
+text_column: ""
+label_column: ""
+label_definitions: {}
+sample_count: null
+class_counts: {}
+missing_text_count: null
+missing_label_count: null
+duplicate_count: null
+duplicate_policy: ""
+split_strategy: ""
+random_seed: null
+preprocessing: []
+known_biases_and_limitations: []
+notes: ""
