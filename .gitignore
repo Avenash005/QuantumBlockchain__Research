@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.ipynb_checkpoints/
+
+# Research data and artifacts (keep local unless redistribution is permitted)
+datasets/raw/
+datasets/processed/*
+datasets/embeddings/*
+!datasets/processed/README.md
+!datasets/embeddings/README.md
+artifacts/
+outputs/
+checkpoints/
+*.npy
+*.npz
+*.parquet
+*.pkl
+*.joblib
+
+# Secrets
+.env*
+!.env.example
