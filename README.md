@@ -1,159 +1,60 @@
-# Quantum Computing, AI & Large Language Models
+# Quantum Computing, AI & Large Language Models Research
 
 **Author:** Avenash V  
-**Academic profile:** 2nd Year B.Tech — Software Product Engineering (SPE)  
-**Institution:** Kalvium × VELS  
-**Status:** Ongoing learning and research
+**Program:** B.Tech — Software Product Engineering  
+**Status:** Learning + research in progress  
+**Mentor-review target:** 31 December 2026
 
-A research and learning repository exploring the intersection of **quantum computing, artificial intelligence (AI), machine learning (ML), and large language models (LLMs)**.
+This repository has two connected but distinct tracks:
 
-The repository builds from quantum-computing fundamentals through quantum machine learning, then connects classical AI/ML and LLM techniques to research questions involving text representation and classification.
+1. **Learning track — `quantum/`:** build quantum-computing foundations step by step. Keep this space for explanations, mathematics, worked examples and learning notes.
+2. **Research track — `research/`:** investigate text classification using LLM-derived embeddings and compare classical, quantum and hybrid classifiers with reproducible experiments.
 
-> **Research direction:** investigate text classification at the intersection of LLMs and quantum machine learning. A planned experimental path is to create text embeddings using an LLM, apply preprocessing and dimensionality reduction where appropriate, and compare classical classifiers with quantum or hybrid quantum-classical classifiers using reproducible evaluation.
+## Current research direction
 
-This is an evolving student research repository. It documents concepts, mathematics, papers, diagrams, code examples, datasets, and experiments as they are studied and validated.
+**Working theme:** Evaluating classical, quantum and hybrid classifiers on LLM-derived text embeddings for a public text-classification task.
 
----
+The planned pipeline is public dataset → audit and split → text preprocessing → fixed LLM/embedding encoder → embedding analysis and dimensionality reduction → classical baselines → quantum/hybrid pilot → matched evaluation.
 
-## Research areas
+This is a research question, not a conclusion. We do not assume quantum advantage, improved accuracy, or faster execution. Those claims require evidence from fair experiments.
 
-| Area | Scope | Status |
-|---|---|---|
-| **Quantum foundations** | Classical information, quantum physics, qubits, superposition, measurement, entanglement | Learning notes through entanglement |
-| **AI & LLMs** | AI fundamentals, NLP, language models, tokenization, embeddings, model evaluation | To be expanded |
-| **Machine learning** | Classification, feature engineering, dimensionality reduction, evaluation | To be expanded |
-| **Quantum machine learning** | Quantum kernels, QSVM, quantum KNN, QNNs, hybrid quantum-classical models | Literature review and foundations |
-| **Research experiments** | LLM-based text embeddings and classical vs quantum/hybrid classification | Planned |
+## Research decisions
 
-## Repository structure
+| Item | Current decision |
+|---|---|
+| Domain | Text classification |
+| Data | Public datasets; final dataset pending audit |
+| Representation | LLM/embedding-model text vectors |
+| Implementation | Python and NumPy foundations |
+| Comparison | Classical vs quantum vs hybrid |
+| Evaluation | Reproducible metrics, runtime and resource reporting |
+| Target | Mentor review by 31 December 2026 |
 
-```text
-Quantum-AI-LLM-Research/
-├── README.md
-├── quantum/
-│   ├── README.md
-│   ├── 01-classical-computing/
-│   ├── 02-quantum-physics/
-│   ├── 03-qubits/
-│   ├── 04-superposition/
-│   ├── 05-quantum-measurement/
-│   └── 06-quantum-entanglement/
-├── ai/
-│   ├── fundamentals/
-│   ├── neural-networks/
-│   ├── natural-language-processing/
-│   ├── large-language-models/
-│   ├── embeddings/
-│   └── experiments/
-├── machine-learning/
-│   ├── fundamentals/
-│   ├── supervised-learning/
-│   ├── unsupervised-learning/
-│   ├── dimensionality-reduction/
-│   ├── model-evaluation/
-│   └── experiments/
-├── quantum-machine-learning/
-│   ├── README.md
-│   ├── fundamentals/
-│   ├── quantum-feature-maps/
-│   ├── quantum-kernels/
-│   ├── quantum-svm/
-│   ├── quantum-knn/
-│   ├── quantum-neural-networks/
-│   └── hybrid-models/
-├── research/
-│   ├── README.md
-│   ├── problem-statement/
-│   ├── literature-review/
-│   ├── text-classification/
-│   ├── methodology/
-│   └── experiments/
-├── examples/
-│   ├── python/
-│   ├── notebooks/
-│   └── visualizations/
-├── datasets/
-│   ├── README.md
-│   └── processed/
-├── assets/
-│   ├── images/
-│   ├── diagrams/
-│   └── charts/
-├── references/
-└── notes/
-```
+## Repository map
 
-## Quantum foundations: current learning boundary
+- `quantum/` — learning foundations; currently classical computing through entanglement.
+- `ai/` — AI, NLP, LLMs and embeddings.
+- `machine-learning/` — classical ML baselines, reduction and evaluation.
+- `quantum-machine-learning/` — quantum kernels, feature maps and hybrid methods.
+- `datasets/` — public dataset cards, split and artifact conventions.
+- `research/` — problem statement, literature review, methodology, experiments and execution plan.
+- `examples/` — small runnable demonstrations and notebooks.
+- `references/` — source bibliography and paper notes.
+- `assets/` — diagrams and experiment plots.
+- `notes/` — dated questions and mentor feedback.
 
-The `quantum/` directory follows this learning sequence:
+## Research workflow
 
-1. Classical computing and binary information
-2. Introduction to quantum physics
-3. Qubits and state representation
-4. Quantum superposition
-5. Quantum measurement and the Born rule
-6. Quantum entanglement
+See [research/README.md](research/README.md) for the full protocol and [research/execution-plan.md](research/execution-plan.md) for the December milestones.
 
-The current foundational study ends at entanglement. Quantum gates, circuits, algorithms, and hardware will be added in a later stage as they are studied.
+## Research integrity
 
-## Quantum machine learning
+- Verify dataset licences and cite original sources.
+- Keep test data isolated from all fitting and model selection.
+- Use strong classical baselines and matched splits.
+- Record model revisions, seeds, package versions, circuit details and compute costs.
+- Distinguish simulator experiments from hardware execution.
+- Report failures, uncertainty and limitations.
+- Do not claim novelty or quantum advantage before literature and experimental verification.
 
-Quantum machine learning (QML) studies how quantum information processing can be integrated with machine-learning methods. This repository will distinguish between:
-
-- **Quantum-enhanced classical ML:** a quantum component is used within an otherwise classical learning workflow, such as a quantum kernel used by an SVM.
-- **Native quantum ML:** the learning model itself is formulated around quantum states and operations, such as quantum neural-network approaches.
-- **Hybrid quantum-classical ML:** classical preprocessing or optimization is combined with parameterized quantum computations.
-
-Topics planned for study include quantum feature maps, quantum kernels, QSVM, quantum KNN, quantum neural networks, and hybrid architectures.
-
-## Research direction: LLM embeddings for text classification
-
-The intended experimental workflow is:
-
-```mermaid
-flowchart TD
-  A[Public text dataset] --> B[Cleaning and preprocessing]
-  B --> C[LLM-based text embeddings]
-  C --> D[Feature analysis / dimensionality reduction]
-  D --> E[Classical baseline classifiers]
-  D --> F[Quantum or hybrid classifiers]
-  E --> G[Reproducible evaluation]
-  F --> G
-  G --> H[Compare results and limitations]
-```
-
-The comparison should use consistent dataset splits and clearly documented preprocessing. Evaluation should include suitable metrics such as accuracy, precision, recall, F1-score, confusion matrices, and computational/resource measurements where feasible. The classical baseline must be treated seriously; a quantum approach should not be assumed to be faster or more accurate without evidence.
-
-## Initial literature reference
-
-Devadas, R. M., & T, S. (2025). *Quantum machine learning: A comprehensive review of integrating AI with quantum computing for computational advancements*. **MethodsX, 14**, 103318.
-
-- DOI: [10.1016/j.mex.2025.103318](https://doi.org/10.1016/j.mex.2025.103318)
-- The review discusses quantum-enhanced classical ML and native QML, including SVM, KNN, and quantum neural networks.
-- It surveys concepts such as quantum feature mapping, distance metrics, circuit design, and hybrid quantum-classical architectures.
-- It identifies challenges including noise, hardware limitations, scalability, training cost, and encoding classical data into quantum systems.
-
-This paper is a starting point for the literature review, not proof that QML universally outperforms classical ML. Its findings and cited studies should be critically checked before being used to justify an experiment.
-
-## Documentation and experiment standards
-
-- Explain concepts before using advanced notation; define all mathematical symbols.
-- Give substantial topics their own Markdown pages.
-- Include diagrams and visual references with attribution and licence details.
-- Cite primary research papers, standards, books, and official documentation.
-- Record dataset source, licence, preprocessing, splits, model settings, random seeds, software versions, and evaluation metrics.
-- Separate simulation results from results obtained on quantum hardware.
-- Report limitations, resource costs, and negative results as well as positive findings.
-- Do not claim quantum advantage unless the experiment supports that claim under a fair comparison.
-
-## Author
-
-**Avenash V**  
-2nd Year — B.Tech Software Product Engineering (SPE)  
-Kalvium × VELS  
-
-[GitHub profile](https://github.com/Avenash005)
-
----
-
-*An evolving learning and research repository. Content is added progressively as concepts are studied, implemented, and reviewed.*
+*This repository is an evolving learning and research record. Planned work is labelled as planned; measured results will only be added after execution.*
