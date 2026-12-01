@@ -1,78 +1,68 @@
 # Execution Plan — Mentor Review by 31 December 2026
 
-**Research direction:** text classification using LLM embeddings and classical/quantum/hybrid classifiers.  
-**Dataset approach:** public.  
-**Target deliverable:** mentor-ready proposal and reproducible pilot, not a guaranteed positive result.
+**Direction:** text classification using LLM embeddings and classical/quantum/hybrid classifiers.  
+**Data:** public datasets.  
+**Deliverable:** mentor-ready proposal and reproducible pilot, not a guaranteed positive result.
 
-## Work packages
+## 1–7 December — Literature and question validation
+- Search and screen primary studies and surveys.
+- Build a paper extraction matrix.
+- Identify existing quantum/hybrid text-classification work and credible baselines.
+- Define a defensible gap or revise the question.
+- Draft a one-page problem statement.
 
-### WP1 — Literature and question validation (1–7 December)
+**Exit:** cited evidence supports a narrow and feasible research question.
 
-- Search and screen papers using the literature-review protocol.
-- Build the paper extraction table.
-- Identify existing quantum/hybrid text-classification studies and credible classical baselines.
-- Identify candidate gap, or narrow/revise the question if no defensible gap exists.
-- Produce a one-page problem statement and mentor questions.
+## 8–14 December — Dataset and embedding pipeline
+- Shortlist public datasets; verify source, licence and terms.
+- Audit labels, class balance, duplicates, missing data and text lengths.
+- Freeze split strategy and save split IDs.
+- Implement minimal text cleaning and fixed-model embedding generation.
+- Cache vectors with provenance and inspect dimensions, norms and missing values.
 
-**Exit:** cited evidence supports the chosen task and a feasible comparison.
+**Exit:** dataset card, split manifest, preprocessing and embedding artifacts.
 
-### WP2 — Dataset and representation pipeline (8–14 December)
+## 15–18 December — Classical baselines and reduction
+- Implement dummy, logistic regression and linear SVM baselines.
+- Add a suitable nonlinear baseline if justified.
+- Fit scaling/reduction on training data only.
+- Choose a reduced feature dimension using validation protocol and compute constraints.
 
-- Compare public dataset candidates and verify provenance/licence.
-- Audit sample counts, labels, imbalance, duplicates, missing data and text lengths.
-- Freeze split strategy and record IDs/indices.
-- Implement minimal cleaning and embedding generation.
-- Cache embeddings with model and data provenance metadata.
-- Inspect vector dimensions, norms, missing values and basic distribution.
+**Exit:** credible baseline results and a justified feature representation.
 
-**Exit:** dataset card, split manifest, embedding matrix and reproducible preprocessing.
-
-### WP3 — Classical baselines and reduction (15–18 December)
-
-- Build dummy, logistic regression and linear SVM baselines.
-- Add one suitable nonlinear baseline when justified.
-- Fit scaler/reduction using training data only.
-- Compare a small set of reduced dimensions based on a validation protocol.
-- Freeze the primary dimension for the quantum pilot.
-
-**Exit:** credible baseline metrics and selected representation with rationale.
-
-### WP4 — Quantum/hybrid pilot (19–23 December)
-
-- Select one approach based on literature and compute feasibility.
-- Document encoding, circuit, qubit count, shots and simulator.
-- Run small-scale training/evaluation using the same splits.
-- Log circuit evaluations, execution time and resource constraints.
+## 19–23 December — Quantum/hybrid pilot
+- Select one method based on literature and feasibility.
+- Document encoding, circuit, qubit count, shots and backend.
+- Run a small-scale pilot on the same split.
+- Log circuit evaluations, runtime and resource limits.
 - Repeat seeds where feasible.
 
-**Exit:** runnable quantum/hybrid pilot and transparent resource report, even if performance is weak.
+**Exit:** runnable pilot and transparent resource report, even if performance is weak.
 
-### WP5 — Matched evaluation and analysis (24–27 December)
-
+## 24–27 December — Matched evaluation
 - Evaluate frozen models on the untouched test set.
-- Produce metrics, per-class results, confusion matrices and uncertainty.
-- Compare predictive quality and end-to-end compute cost.
-- Run error analysis and identify threats to validity.
-- Report negative or inconclusive outcomes.
+- Report metrics, per-class results, uncertainty and confusion matrices.
+- Compare predictive quality and end-to-end cost.
+- Analyze errors and threats to validity.
+- Report negative or inconclusive results.
 
-**Exit:** complete results package with cautious interpretation.
+**Exit:** complete results package.
 
-### WP6 — Mentor package (28–31 December)
-
-- Finalize research question, background and gap.
-- Summarize dataset, method, baselines and experimental protocol.
-- Include tables/plots, limitations, ethics/licence and reproducibility.
-- List unresolved choices and the next research phase.
+## 28–31 December — Mentor package
+- Finalize background, question and evidence-backed gap.
+- Summarize dataset, models, protocol and results.
+- Include limitations, ethics/licence and reproducibility instructions.
+- List unresolved choices and next steps.
 - Prepare a short presentation and mentor-review README.
 
-**Exit:** versioned mentor-review package committed to the repository by 31 December.
+**Exit:** versioned mentor-review package.
 
-## Priority order if time or compute is constrained
+## Priority if time/compute is constrained
 
-1. Literature verification and valid problem framing.
+1. Literature verification and valid framing.
 2. Dataset provenance, splits and leakage controls.
 3. Embeddings and classical baselines.
 4. One minimal quantum/hybrid pilot.
-5. Complete reporting and mentor package.
+5. Complete reporting.
 
-Reduce model count or dataset size transparently before weakening evaluation integrity. Do not skip classical baselines or use the test set for iterative tuning.
+Reduce model count or dataset size transparently; do not skip baselines or tune on the test set.
