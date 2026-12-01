@@ -1,29 +1,32 @@
 # Quantum Machine Learning (QML)
 
-Quantum machine learning studies the integration of quantum computing with machine-learning methods. This folder will cover quantum-enhanced classical methods, native quantum learning models, and hybrid quantum-classical workflows.
+QML studies how quantum information processing can be integrated with machine-learning workflows. Keep conceptual learning here; record the actual research protocol and results under `research/`.
 
 ## Learning roadmap
-1. QML overview and mathematical prerequisites
-2. Classical data encoding and quantum feature maps
-3. Quantum kernels and state fidelity
-4. Quantum Support Vector Machines (QSVM)
-5. Quantum K-Nearest Neighbors (QKNN)
-6. Quantum Neural Networks (QNNs)
-7. Hybrid quantum-classical training
-8. Noise, resource requirements, scalability, and evaluation
 
-## Approaches to distinguish
+1. QML overview and mathematical prerequisites.
+2. Classical data encoding and quantum feature maps.
+3. Quantum kernels and state fidelity.
+4. Quantum-kernel SVM.
+5. Quantum KNN and distance estimation.
+6. Parameterized quantum circuits and QNNs.
+7. Hybrid quantum-classical optimization.
+8. Noise, barren plateaus, resource requirements and scaling.
+9. Reproducible benchmarking and classical comparisons.
 
-- **Quantum-enhanced classical ML:** use quantum routines as components of classical models, for example a quantum kernel with an SVM.
-- **Native QML:** formulate a learning model using quantum states and operations.
-- **Hybrid QML:** combine classical preprocessing or optimization with quantum computation.
+## Method families
 
-## Important evaluation cautions
+- **Quantum kernel methods:** quantum circuits estimate similarities; a classical kernel learner uses the resulting kernel.
+- **Variational quantum models:** parameterized circuits are optimized, often with a classical optimizer and quantum measurements.
+- **Hybrid workflows:** classical preprocessing/optimization is combined with quantum computation.
+- **Classical simulation:** a classical computer simulates a circuit and has its own computational scaling limits.
 
-Quantum methods are not automatically faster or more accurate. Account for data encoding, circuit depth, number of measurements/shots, hardware or simulator noise, classical optimization, and end-to-end runtime. Compare against credible classical baselines.
+## Research connection
 
-## Initial review paper
+LLM embeddings are classical vectors. They must be encoded into quantum states. Feature dimension, encoding strategy, qubit count, circuit depth, shots and repeated evaluations constrain feasibility. Dimensionality reduction may be needed; fit it on training data only and report information loss.
 
-Devadas, R. M., & T, S. (2025). *Quantum machine learning: A comprehensive review of integrating AI with quantum computing for computational advancements*. MethodsX, 14, 103318. [https://doi.org/10.1016/j.mex.2025.103318](https://doi.org/10.1016/j.mex.2025.103318)
+A quantum-kernel SVM is a candidate pilot, not a predetermined novelty claim. Compare against credible classical baselines on the same examples and splits.
 
-The review surveys SVM, KNN, QNN, feature mapping, distance metrics, and hybrid architectures. It also highlights noise sensitivity, hardware constraints, scalability, and training cost. See `references/research-papers.md` for the citation record.
+## Required reporting
+
+Record feature map, circuit diagram, qubit count, depth, entanglement, backend, shots, noise model, number of circuit evaluations, optimizer, runtime and hardware/simulator distinction. Do not infer quantum advantage from simulator accuracy alone.
