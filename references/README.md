@@ -1,14 +1,24 @@
-# Research Papers
+# Research References
 
-## Quantum machine learning review
+Maintain complete citation metadata and stable DOI/publisher links. Mark preprints clearly. Distinguish a paper's reported claims from your own interpretation.
 
-Devadas, R. M., & T, S. (2025). Quantum machine learning: A comprehensive review of integrating AI with quantum computing for computational advancements. *MethodsX, 14*, 103318.
+## Seed review
+
+Devadas, R. M., & T, S. (2025). *Quantum machine learning: A comprehensive review of integrating AI with quantum computing for computational advancements*. MethodsX, 14, 103318.
 
 - DOI: https://doi.org/10.1016/j.mex.2025.103318
-- Scope: quantum-enhanced classical ML and native QML; SVM, KNN, quantum neural networks; quantum feature maps, distance metrics, circuit design, applications, and limitations.
-- Research gaps discussed: noisy hardware, error correction, limited data encoding, scalability, training/resource costs, and generalization beyond small benchmark datasets.
-- Note: use as a survey and follow its cited primary studies for detailed claims.
+- Use: broad QML survey and a route to relevant primary studies.
+- Verification task: confirm bibliographic metadata and publication details at the publisher/DOI page before formal citation.
+- Caution: a survey alone is not sufficient evidence for a specific performance claim. Read the primary experiments it cites.
 
-## Additional papers
+## Reference entry template
 
-Add each source with authors, title, venue, year, DOI/stable URL, methodology, dataset, main result, limitations, and relevance to the research question.
+- Full citation:
+- DOI/stable URL:
+- Publication status:
+- Topic:
+- Dataset/method/metrics:
+- Main result (as reported by authors):
+- Limitations:
+- Relevance to our research question:
+- Verification date:
