@@ -1,0 +1,37 @@
+experiment:
+  id: EXP-001
+  name: ag-news-sentence-embeddings-qsvc-pilot
+  seed: 42
+  output_dir: artifacts/exp001
+dataset:
+  id: fancyzhx/ag_news
+  text_column: text
+  label_column: label
+  train_examples_per_class: 20
+  test_examples_per_class: 8
+  label_names:
+    0: World
+    1: Sports
+    2: Business
+    3: Sci/Tech
+embeddings:
+  model: sentence-transformers/all-MiniLM-L6-v2
+  batch_size: 32
+  normalize_embeddings: true
+preprocessing:
+  pca_components: 4
+  quantum_angle_min: 0.0
+  quantum_angle_max: 6.283185307179586
+quantum:
+  classifier: QSVC
+  feature_map: ZZFeatureMap
+  reps: 2
+  entanglement: linear
+  shots: 1024
+  backend: qiskit-aer-SamplerV2
+  simulator_method: statevector
+  C: 1.0
+classical:
+  logistic_regression_C: 1.0
+  svm_kernel: rbf
+  svm_C: 1.0
