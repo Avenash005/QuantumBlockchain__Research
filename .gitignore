@@ -24,3 +24,5 @@ checkpoints/
 # Secrets
 .env*
 !.env.example
+Lib
+.venv-exp001

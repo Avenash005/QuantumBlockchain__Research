@@ -1,8 +1,0 @@
-# Research environment starter. Pin exact versions in a lock file after the first validated setup.
-numpy
-pandas
-scikit-learn
-matplotlib
-seaborn
-jupyter
-sentence-transformers
