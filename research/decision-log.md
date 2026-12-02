@@ -2,7 +2,7 @@
 
 | Date | Decision | Rationale | Status |
 |---|---|---|---|
-| 2026-11-28 | Shifted from quantum + blockchain to quantum computing + LLMs/AI | Research focus changed | Confirmed |
+| 2026-11-28 | Research focus: quantum computing, LLMs and AI | Defines the project's current scope | Confirmed |
 | 2026-11-28 | Initial research domain is text classification | Concrete supervised-learning task | Confirmed |
 | 2026-11-28 | Use public datasets | Provenance and reproducibility | Confirmed |
 | 2026-11-28 | Explore LLM embeddings + reduction + classical vs quantum/hybrid classifiers | Proposed experimental workflow | Provisional pending literature review |
